@@ -176,28 +176,6 @@ Key points:
 
 ---
 
-### 2.4.2 Filters (Real-Time Processing)
-
-Filters operate **in real time**, per voice.
-
-They are applied:
-- During audio playback
-- Inside the real-time processing path
-
-Characteristics of filters:
-- Must be fast and predictable
-- Are evaluated per sample or per block
-- Scale with polyphony
-
-Typical examples include:
-- Envelopes
-- Gain stages
-- Real-time modulation or shaping components
-
-This separation allows Loopino to combine high-quality offline processing with stable, low-latency real-time performance.
-
----
-
 ## 2.6 Sample Loading and Editing
 
 ### 2.6.1 Loading Samples
