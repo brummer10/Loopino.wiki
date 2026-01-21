@@ -78,7 +78,7 @@ Machines operate **offline**.
 
 They are used to:
 - Analyze samples
-- Time-stretch or pitch-shift audio
+- Time-stretch audio
 - Generate a **key cache** (preprocessed data per key)
 
 Characteristics of machines:
@@ -87,7 +87,17 @@ Characteristics of machines:
 - Run outside the real-time audio callback
 - Produce deterministic, reusable results
 
-Once a machine has generated its output, the results are stored and reused during playback.
+Machines are arranged in a **user-defined processing chain**.
+
+The processing order of machines can be changed via **drag and drop** in the user interface.
+
+Whenever the machine order or parameters change:
+- The **key cache is rebuilt**
+- All affected keys are regenerated offline
+
+This ensures that playback always reflects the current machine configuration.
+
+Once a machine chain has generated its output, the results are stored and reused during playback.
 
 ---
 
@@ -104,12 +114,20 @@ Characteristics of filters:
 - Are evaluated per sample or per block
 - Scale with polyphony
 
+Filters are also arranged in a **user-defined processing chain**.
+
+The processing order of filters can be changed via **drag and drop**.
+
+Changes to filter order or parameters:
+- Take effect immediately
+- Do not require rebuilding the key cache
+
 Typical examples include:
 - Envelopes
 - Gain stages
 - Real-time modulation or shaping components
 
-This separation allows Loopino to combine high-quality offline processing with stable, low-latency real-time performance.
+This separation allows Loopino to combine flexible signal routing with stable, low-latency real-time performance.
 
 ---
 
