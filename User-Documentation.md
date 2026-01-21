@@ -198,6 +198,46 @@ This separation allows Loopino to combine high-quality offline processing with s
 
 ---
 
+## 2.6 Sample Loading and Editing
+
+### 2.6.1 Loading Samples
+
+Samples can be loaded into Loopino in two ways:
+- Using the integrated **file browser**
+- Via **drag and drop** from the operating system
+
+Once loaded, the sample becomes the source material for further processing and key mapping.
+
+---
+
+### 2.6.2 Wave View and Trimming
+
+After loading, the sample is displayed in the **wave view** window.
+
+In this view, the user can:
+- Define clip start and end points
+- Trim the sample to the desired region
+
+A small, dedicated **preview player** allows playback of the *original, untrimmed sample*.
+
+This preview player is intended to:
+- Audition the material
+- Verify clip points before trimming
+
+---
+
+### 2.6.3 Destructive Editing
+
+Sample trimming in Loopino is **destructive**.
+
+This means:
+- Once the sample is trimmed, the discarded audio data is permanently removed
+- The operation cannot be undone
+
+This design keeps the internal data model simple and ensures that all subsequent processing stages operate on a clearly defined, final sample buffer.
+
+---
+
 ## 3. Polyphony and Voices
 
 ### 3.1 Voice Model
